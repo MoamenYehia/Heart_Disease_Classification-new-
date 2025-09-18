@@ -14,7 +14,7 @@ This project develops and compares machine learning models for heart disease pre
 
 ## 📊 Dataset
 
-- **Source:** Kaggle Heart Disease Dataset
+- **Source:** Kaggle Heart Disease Dataset  Link : https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
 - **Size:** 1025 samples with 13 features
 - **Target:** Binary classification (heart disease present/absent)
 - **Features:** Mix of numerical, binary, and ordinal categorical variables
